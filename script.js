@@ -30,7 +30,7 @@ setInterval(() => showRev((ri + 1) % revs.length), 5000);
 const U = 'https://images.unsplash.com/';
 const services = {
   bridalhd: {title:"Bridal HD Makeup", desc:"A complete bridal look designed around your outfit, skin tone and wedding theme, built to last from the first ritual to the last photo.",
-    photos:["Images/hd.jpeg", "Images/hd2.jpeg"],
+    photos:["Images/hd1.jpeg", "Images/hd2.jpeg"],
     steps:["Consultation: we discuss your outfit, theme and the look you want.","Skin prep: As per skin type.","Makeup inluding Eye lashes and Lens", "Hairstyle including hair extensions and accessories","Saree Draping: styling, dupatta and jewellery setting."],
     brands:"MAC Cosematics, Huda Beauty, NARS Cosmetics, Make Up For Ever, Too Faced, Laura Mercier, etc.",
     price:"Starting from Rs. 23,000"},
